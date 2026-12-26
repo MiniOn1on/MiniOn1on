@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans+SC&pause=1200&color=ff85a2&width=450&lines=こんにちは、世界！;Hi+there,+I'm+MiniOn1on;Keep+coding+%26+stay+cool" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans+SC&pause=1200&color=ff85a2&width=450&center=true&lines=こんにちは、世界！;Hi+there,+I'm+MiniOn1on;Keep+coding+%26+stay+cool" alt="Typing SVG" />
 </p>
 
 <h1 align="center">
