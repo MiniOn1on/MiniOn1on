@@ -78,6 +78,4 @@
   洋葱MiniOn1on 🧅
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MiniOn1on&color=ff69b4" alt="views" />
-</p>
+
